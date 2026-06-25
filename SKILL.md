@@ -19,6 +19,7 @@ CANDIDATE_PROFILE: references/candidate-profile.md
 ROLE_PROFILES: references/role-profiles.md
 TEMPLATE: assets/resume-template.tex
 OUTPUT_DIR: output/resumes
+LATEX_BUILD_COMMAND: latexmk -xelatex -interaction=nonstopmode -halt-on-error
 ```
 
 For a public template repository, provide only sample files:
@@ -57,7 +58,22 @@ examples/job-description.sample.md
    - action/result bullets, not duty lists
    - one page preferred; two pages only when requested or genuinely necessary
 7. If creating a PDF, generate `.tex` from `assets/resume-template.tex`, compile with
-   `pdflatex` when available, and review extracted text or rendered output.
+   `LATEX_BUILD_COMMAND <file>.tex` when available, and review extracted text or
+   rendered output. If compilation is unavailable, provide the `.tex` or Markdown draft
+   and explain the missing tool.
+
+## LaTeX/PDF Output Rule
+
+For any LaTeX-format resume output, use TeX Live with `latexmk` as the final build path:
+
+```bash
+latexmk -xelatex -interaction=nonstopmode -halt-on-error main.tex
+```
+
+Prefer `xelatex` because resume artifacts may include Unicode, Chinese names, or modern
+system fonts. Rely on `latexmk` for reruns and auxiliary-file handling. Do not fall back
+to `pdflatex` unless the user explicitly asks for it or `xelatex` is unavailable and the
+source is ASCII-only.
 
 ## Truth Rules
 
@@ -92,4 +108,3 @@ For each job description, produce:
 - Copy `references/role-profiles.sample.md` to `references/role-profiles.md`
   and customize it locally.
 - Keep real private files out of Git. The provided `.gitignore` already excludes them.
-
