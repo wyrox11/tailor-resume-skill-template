@@ -63,7 +63,7 @@ Codex install:
 
 ```bash
 mkdir -p ~/.codex/skills
-git clone https://github.com/wyrox11/tailor-resume-skill-template.git \
+git clone https://github.com/wyrox1/tailor-resume-skill-template.git \
   ~/.codex/skills/tailor-resume
 cd ~/.codex/skills/tailor-resume
 cp references/candidate-profile.sample.md references/candidate-profile.md
