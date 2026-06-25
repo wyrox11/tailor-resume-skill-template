@@ -1,0 +1,24 @@
+# Local private resume database. Keep these out of public repositories.
+references/candidate-profile.md
+references/role-profiles.md
+references/master-resume.md
+
+# Generated resume outputs.
+output/
+*.aux
+*.log
+*.out
+*.pdf
+
+# Local secrets and environment files.
+.env
+.env.*
+
+# OS/editor/cache files.
+.DS_Store
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+

@@ -1,0 +1,50 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.65in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=*, topsep=2pt, itemsep=1pt, parsep=0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing{\section}{0pt}{7pt}{4pt}
+
+\newcommand{\resumeHeader}[4]{
+  {\LARGE \textbf{#1}}\\
+  #2 \textbar{} #3 \textbar{} #4
+}
+
+\newcommand{\entry}[4]{
+  \textbf{#1} \hfill #2\\
+  \textit{#3} \hfill \textit{#4}
+}
+
+\begin{document}
+
+\resumeHeader{CANDIDATE_NAME}{PHONE}{EMAIL}{LOCATION_OR_LINKEDIN}
+
+\section*{Professional Summary}
+SUMMARY_TEXT
+
+\section*{Education}
+EDUCATION_TEXT
+
+\section*{Skills}
+SKILLS_TEXT
+
+\section*{Experience}
+EXPERIENCE_TEXT
+
+\section*{Projects}
+PROJECTS_TEXT
+
+\section*{Research, Awards and Languages}
+OTHER_TEXT
+
+\end{document}
+

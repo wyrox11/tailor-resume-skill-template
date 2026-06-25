@@ -1,0 +1,8 @@
+interface:
+  display_name: "Tailor Resume"
+  short_description: "Tailor truthful ATS-friendly resumes from a private local candidate profile."
+  default_prompt: "Use $tailor-resume to tailor my resume for this job description while keeping all claims truthful."
+
+policy:
+  allow_implicit_invocation: true
+
